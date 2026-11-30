@@ -1,0 +1,27 @@
+:root{--bg:#fff;--ink:#1f2933;--muted:#5b6670;--line:#d9dee3;--soft:#f4f6f8;--accent:#2f5d8a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px}
+header h1{margin:0 0 12px;font-size:1.4rem;letter-spacing:.5px}
+nav{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+nav a{padding:6px 16px;border:1px solid var(--line);border-radius:4px;color:var(--ink);text-decoration:none;font-size:.95rem}
+nav a:hover,nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.banner{height:180px;margin-top:16px;border-radius:6px;background:linear-gradient(135deg,#dbe7f3,#eef3f8 55%,#e3ecf5);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px}
+.banner h2{margin:0;font-size:1.6rem;font-weight:600}
+.banner p{margin:4px 0 0;color:var(--muted)}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:24px;margin-top:20px}
+aside{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:18px}
+aside h3,main h3{margin:0 0 10px;font-size:1.05rem}
+aside dl{margin:0;font-size:.92rem}
+aside dt{font-weight:600;margin-top:8px}
+aside dd{margin:0;color:var(--muted)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tabs button{font:inherit;font-weight:600;padding:18px 0;background:#fff;border:2px solid var(--line);border-radius:4px;cursor:pointer;color:var(--ink)}
+.tabs button:hover{border-color:var(--accent)}
+.tabs button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tabs button:focus-visible,nav a:focus-visible{outline:3px solid #8fb4d9;outline-offset:2px}
+.story{margin-top:18px;font-size:.95rem}
+.story h3{color:var(--accent)}
+.story p{margin:0 0 8px}
+footer{margin-top:24px;padding:12px;text-align:center;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(2,1fr)}}

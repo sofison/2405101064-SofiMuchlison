@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Web Portofolio – Sofi Muchlison</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>WEB PORTOFOLIO</h1>
+<nav>
+<a href="#beranda" class="on">Beranda</a>
+<a href="#pendidikan">Pendidikan</a>
+<a href="#kontak">Kontak</a>
+</nav>
+</header>
+
+<section class="banner" id="beranda">
+<div><h2>Sofi Muchlison</h2><p>Mahasiswa Teknik Informatika</p></div>
+</section>
+
+<div class="layout">
+<aside>
+<h3>Tentang Aku</h3>
+<p style="margin:0 0 8px;font-size:.92rem;color:var(--muted)">Halo, saya Sofi Muchlison, mahasiswa S1 Teknik Informatika semester 5 yang sedang belajar membuat halaman web dan aplikasi.</p>
+<dl>
+<dt>Nama</dt><dd>Sofi Muchlison</dd>
+<dt>Pendidikan terakhir</dt><dd>MAN</dd>
+<dt>Kuliah</dt><dd>S1 Teknik Informatika, semester 5</dd>
+</dl>
+</aside>
+
+<main id="pendidikan">
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-k="sd">SD</button>
+<button role="tab" aria-selected="false" data-k="mts">MTs</button>
+<button role="tab" aria-selected="false" data-k="man">MAN</button>
+<button role="tab" aria-selected="false" data-k="s1">S1</button>
+</div>
+<div class="story" id="story" role="tabpanel"></div>
+</main>
+</div>
+
+<footer id="kontak">&copy; 2026 Sofi Muchlison. All rights reserved.</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
